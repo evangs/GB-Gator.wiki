@@ -1,0 +1,2 @@
+# Backend Tech Stack
+Currently I am looking at using express.js with passport.js for user management. I am also currently planning on using Postgres for the db unless someone has a better idea. All of this is up for debate - feel free to start a discussion on slack if you disagree with any of these selections or know of something really awesome to use instead.
